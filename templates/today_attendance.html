@@ -1,0 +1,37 @@
+<link rel="stylesheet" href="/static/css/style.css">
+
+<div class="navbar">
+    <a href="/admin">⬅ Back</a>
+</div>
+
+<div class="container">
+    <div class="table-box">
+        <h2>Today Attendance</h2>
+
+        <table>
+            <tr>
+                <th>S.no</th>
+                <th>Reg No</th>
+                <th>Name</th>
+                <th>Hour</th>
+                <th>Date & Time</th>
+                <th>Confidence</th>
+                <th>Status</th>
+            </tr>
+
+            {% for row in data %}
+            <tr>
+                <td>{{row[0]}}</td>
+                <td>{{row[1]}}</td>
+                <td>{{row[2]}}</td>
+                <td>{{row[3]}}</td>
+                <td>{{row[4]}}</td>
+                <td>{{row[5]}}</td>
+                <td>{{row[6]}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <a href="{{ url_for('download_csv') }}" class="btn">Download CSV</a>
+        <a href="{{ url_for('download_pdf') }}" class="btn">Download PDF</a>
+    </div>
+</div>

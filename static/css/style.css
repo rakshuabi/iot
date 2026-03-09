@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #1e293b;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h3 {
+    font-size: 22px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* CONTAINER */
+
+.container {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-btns,
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* BIG BUTTONS */
+
+.big-btn {
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    border: none;
+    padding: 20px;
+    font-size: 17px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.big-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* NORMAL BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.logout {
+    background: #dc2626;
+}
+
+.logout:hover {
+    background: #b91c1c;
+}
+
+/* CARD (LOGIN + REGISTER) */
+
+.card {
+    background: white;
+    padding: 35px;
+    width: 350px;
+    margin: 80px auto;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+.card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.card button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #1d4ed8;
+}
+
+/* TABLE BOX */
+
+.table-box {
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.table-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+/* LIVE CAMERA BOX */
+
+.live-box {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.live-box h2 {
+    margin-bottom: 15px;
+}
+
+.live-box img {
+    border-radius: 12px;
+    border: 3px solid #2563eb;
+    margin-bottom: 15px;
+}
+
+/* LINKS */
+
+a {
+    text-decoration: none;
+}
+
+p a {
+    color: #2563eb;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container{
+        padding: 15px;
+    }
+
+    .card{
+        width: 90%;
+    }
+}
